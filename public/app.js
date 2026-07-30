@@ -35,6 +35,8 @@ function updateDistributorFilter() {
 }
 
 function renderMovies() {
+  document.getElementById('totalCount').textContent = `総作品数: ${allMovies.length}件`;
+
   const filterVal = document.getElementById('distributorFilter').value;
   const originVal = document.getElementById('originFilter').value;
   const formatVal = document.getElementById('formatFilter').value;
