@@ -47,6 +47,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'シネマトゥデイ':   'UCRxDTCmIjgli-Xgh2KPE9dA',
   'K2Pictures':       'UCXjiG9HYmR5aUumvyDHmCbQ',
   'カルチュアルライフ': 'UCJ2kUthNvNReu9xKTMR00ow',
+  'アンプラグド':      'UCp59E8dqTklA9FKEfiHhuxQ',
 };
 
 // YouTube予告動画を検索して再生数を取得
