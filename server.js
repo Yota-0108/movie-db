@@ -48,6 +48,8 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'K2Pictures':       'UCXjiG9HYmR5aUumvyDHmCbQ',
   'カルチュアルライフ': 'UCJ2kUthNvNReu9xKTMR00ow',
   'アンプラグド':      'UCp59E8dqTklA9FKEfiHhuxQ',
+  'NOTHING NEW':       'UCL65qsX9-XLmT-aKfXaYN3w',
+  'PARCO Movie':       'UCXamyt1pT-Q91P2YzeKyK7A',
 };
 
 // YouTube予告動画を検索して再生数を取得
