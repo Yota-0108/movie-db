@@ -50,6 +50,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'アンプラグド':      'UCp59E8dqTklA9FKEfiHhuxQ',
   'NOTHING NEW':       'UCL65qsX9-XLmT-aKfXaYN3w',
   'PARCO Movie':       'UCXamyt1pT-Q91P2YzeKyK7A',
+  'ブルーロック公式':   'UCt63Gs6vsVTitU9jozgo0zA',
 };
 
 // YouTube予告動画を検索して再生数を取得
