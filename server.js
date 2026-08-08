@@ -53,6 +53,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'PARCO Movie':       'UCXamyt1pT-Q91P2YzeKyK7A',
   'ブルーロック公式':   'UCt63Gs6vsVTitU9jozgo0zA',
   'スターキャットアルバトロス・フィルム': 'UCsuKV3IwmGEHJTvi9GAJ1tA',
+  'ブエナワイカ':      'UC1PEhZKh1oUadLY20JtTH1w',
 };
 
 // YouTube予告動画を検索して再生数を取得
