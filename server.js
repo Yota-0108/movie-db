@@ -29,6 +29,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'トランスフォーマー':  'UCAmXsN8EZCLZxV6PQhhQdZQ',
   'ディズニースタジオ':  'UCCC2KYMK8Xq3Qs6WheLJJmw',
   '20世紀スタジオ':     'UCkvOiP-XrHCDvAoGPC3lZrA',
+  'サーチライトピクチャーズ': 'UClyBpR_Hvev_K6NeXeg4BeQ',
   'スターウォーズ':     'UCGzKKabQ36Chhas5nermAGA',
   'ユニバーサルピクチャーズ': 'UC9llDCAObCbGpsaa66fClKw',
   'イルミネーション':              'UCi0I8qQOvOO0OZlBYovFYdg',
@@ -51,6 +52,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'NOTHING NEW':       'UCL65qsX9-XLmT-aKfXaYN3w',
   'PARCO Movie':       'UCXamyt1pT-Q91P2YzeKyK7A',
   'ブルーロック公式':   'UCt63Gs6vsVTitU9jozgo0zA',
+  'スターキャットアルバトロス・フィルム': 'UCsuKV3IwmGEHJTvi9GAJ1tA',
 };
 
 // YouTube予告動画を検索して再生数を取得
