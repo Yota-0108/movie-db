@@ -18,6 +18,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'SHOCHIKU anime':     'UC6VPE3kztGEtFVcJI0oIiUg',
   'KADOKAWA':           'UCHjj-qlJhYWDacFwnaewV6Q',
   'KADOKAWA Anime':     'UCY5fcqgSrQItPAX_Z5Frmwg',
+  'アニプレックス':     'UC14QT5j2nQI8lKBCGtrrBQA',
   'avex':               'UCKlXiCjg_VI0eZ9kKBeNJgw',
   'GAGA':               'UCaPosffCG5qIORTZUcx-IKg',
   '東京テアトル':       'UCIfX73iNlxOuMBNU9o07wmQ',
@@ -54,6 +55,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'ブルーロック公式':   'UCt63Gs6vsVTitU9jozgo0zA',
   'スターキャットアルバトロス・フィルム': 'UCsuKV3IwmGEHJTvi9GAJ1tA',
   'ブエナワイカ':      'UC1PEhZKh1oUadLY20JtTH1w',
+  '見えない娘':         'UCz5wKzGpGXNOKmC7_ng_9DQ',
 };
 
 // YouTube予告動画を検索して再生数を取得
