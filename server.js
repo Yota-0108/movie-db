@@ -56,6 +56,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'スターキャットアルバトロス・フィルム': 'UCsuKV3IwmGEHJTvi9GAJ1tA',
   'ブエナワイカ':      'UC1PEhZKh1oUadLY20JtTH1w',
   '見えない娘':         'UCz5wKzGpGXNOKmC7_ng_9DQ',
+  'セテラ・インターナショナル': 'UCERq3tPjnY8dyLzwdHPa4tg',
 };
 
 // YouTube予告動画を検索して再生数を取得
