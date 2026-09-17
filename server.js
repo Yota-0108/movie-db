@@ -57,6 +57,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'ブエナワイカ':      'UC1PEhZKh1oUadLY20JtTH1w',
   '見えない娘':         'UCz5wKzGpGXNOKmC7_ng_9DQ',
   'セテラ・インターナショナル': 'UCERq3tPjnY8dyLzwdHPa4tg',
+  'プリキュア公式':     'UCSsjL41NsyqSNNbanuI0htg',
 };
 
 // YouTube予告動画を検索して再生数を取得
