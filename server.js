@@ -19,6 +19,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   'KADOKAWA':           'UCHjj-qlJhYWDacFwnaewV6Q',
   'KADOKAWA Anime':     'UCY5fcqgSrQItPAX_Z5Frmwg',
   'アニプレックス':     'UC14QT5j2nQI8lKBCGtrrBQA',
+  'バンダイナムコフィルムワークス': 'UCQ5URCSs1f5Cz9rh-cDGxNQ',
   'avex':               'UCKlXiCjg_VI0eZ9kKBeNJgw',
   'GAGA':               'UCaPosffCG5qIORTZUcx-IKg',
   '東京テアトル':       'UCIfX73iNlxOuMBNU9o07wmQ',
