@@ -13,6 +13,7 @@ const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_KEY
 // 配給会社名 → YouTubeチャンネルID
 const DISTRIBUTOR_CHANNEL_MAP = {
   '東宝':               'UCTDMT3aL30noTVFgNPA9XtQ',
+  'Toho Animation':     'UC14Yc2Qv92DMuyNRlHvpo2Q',
   '東映':               'UCKtn-oZON38D0v7bLopdqDA',
   '松竹':               'UCulneJtjMARpEHhWQTlGa6w',
   'SHOCHIKU anime':     'UC6VPE3kztGEtFVcJI0oIiUg',
