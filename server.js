@@ -14,6 +14,7 @@ const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_KEY
 const DISTRIBUTOR_CHANNEL_MAP = {
   '東宝':               'UCTDMT3aL30noTVFgNPA9XtQ',
   'Toho Animation':     'UC14Yc2Qv92DMuyNRlHvpo2Q',
+  '東和ピクチャーズ':   'UCa1Q1AQ48KQ_hs5wUot5qjw',
   '東映':               'UCKtn-oZON38D0v7bLopdqDA',
   '東映ビデオ':         'UCFujIrw9QxkWoFupk0QdQNQ',
   '松竹':               'UCulneJtjMARpEHhWQTlGa6w',
