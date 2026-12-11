@@ -15,6 +15,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   '東宝':               'UCTDMT3aL30noTVFgNPA9XtQ',
   'Toho Animation':     'UC14Yc2Qv92DMuyNRlHvpo2Q',
   '東映':               'UCKtn-oZON38D0v7bLopdqDA',
+  '東映ビデオ':         'UCFujIrw9QxkWoFupk0QdQNQ',
   '松竹':               'UCulneJtjMARpEHhWQTlGa6w',
   'SHOCHIKU anime':     'UC6VPE3kztGEtFVcJI0oIiUg',
   'KADOKAWA':           'UCHjj-qlJhYWDacFwnaewV6Q',
