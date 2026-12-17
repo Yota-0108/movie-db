@@ -36,6 +36,7 @@ const DISTRIBUTOR_CHANNEL_MAP = {
   '20世紀スタジオ':     'UCkvOiP-XrHCDvAoGPC3lZrA',
   'サーチライトピクチャーズ': 'UClyBpR_Hvev_K6NeXeg4BeQ',
   'スターウォーズ':     'UCGzKKabQ36Chhas5nermAGA',
+  'Marvel公式':        'UCNGiCktqCkRrk9KEUfGXA_A',
   'ユニバーサルピクチャーズ': 'UC9llDCAObCbGpsaa66fClKw',
   'イルミネーション':              'UCi0I8qQOvOO0OZlBYovFYdg',
   'ソニーピクチャーズ':  'UCx-l79NDhpI8GDyl_A_C1Ew',
